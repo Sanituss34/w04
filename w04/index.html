@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>6714421030 - Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <header>
+            <h1>แบบฟอร์มลงทะเบียน (01)</h1>
+            <p class="subtitle">รหัสนักศึกษา: 6714421030</p>
+        </header>
+
+        <form name="RegForm" onsubmit="return validateForm()" onreset="resetErrors()" novalidate>
+            <fieldset>
+                <legend>ข้อมูลผู้สมัคร</legend>
+
+                <div class="form-group">
+                    <label for="Fname">ชื่อจริง (First Name):</label>
+                    <input type="text" id="Fname" name="FName" placeholder="กรอกชื่อจริงของคุณ">
+                    <small id="Fname-error" class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="Lname">นามสกุล (Last Name):</label>
+                    <input type="text" id="Lname" name="LName" placeholder="กรอกนามสกุลของคุณ">
+                    <small id="Lname-error" class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล (Email):</label>
+                    <input type="email" id="email" name="Email" placeholder="example@mail.com">
+                    <small id="email-error" class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">รหัสผ่าน (Password):</label>
+                    <input type="password" id="password" name="Password" placeholder="อย่างน้อย 6 ตัวอักษร">
+                    <small id="password-error" class="error-text"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="program">สาขาวิชา (Program):</label>
+                    <select id="program" name="Program">
+                        <option value="">-- โปรดเลือกสาขา --</option>
+                        <option value="CS">วิทยาการคอมพิวเตอร์ (CS)</option>
+                        <option value="IT">เทคโนโลยีสารสนเทศ (IT)</option>
+                        <option value="GI">ภูมิสารสนเทศ (GI)</option>
+                        <option value="CPE">วิศวกรรมคอมพิวเตอร์ (CPE)</option>
+                    </select>
+                    <small id="program-error" class="error-text"></small>
+                </div>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">ลงทะเบียน</button>
+                <button type="reset" class="btn-reset">ล้างค่า</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

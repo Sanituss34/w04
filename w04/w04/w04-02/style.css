@@ -1,0 +1,99 @@
+/* style.css */
+
+/* พื้นหลังและการจัดวาง */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #f1f8e9); /* ฟ้าอ่อน + เขียวอ่อน */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* กล่องฟอร์ม */
+div {
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    width: 420px;
+}
+
+/* หัวข้อ */
+h1 {
+    text-align: center;
+    color: #2e7d32; /* เขียวเข้ม */
+    margin-bottom: 25px;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+/* label และ input */
+form p {
+    margin: 15px 0;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #33691e;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #4db6ac;
+    box-shadow: 0 0 6px rgba(77, 182, 172, 0.5);
+    outline: none;
+}
+
+/* ปุ่ม */
+input[type="submit"],
+input[type="reset"] {
+    width: 48%;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"] {
+    background: #4db6ac; /* ฟ้าเขียว */
+    color: #fff;
+}
+
+input[type="submit"]:hover {
+    background: #00897b;
+}
+
+input[type="reset"] {
+    background: #aed581; /* เขียวอ่อน */
+    color: #fff;
+}
+
+input[type="reset"]:hover {
+    background: #7cb342;
+}
+
+/* ข้อความ error */
+.error-message {
+    color: #d32f2f;
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
